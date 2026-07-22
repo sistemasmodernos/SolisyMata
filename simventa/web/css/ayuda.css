@@ -1,0 +1,21 @@
+.nodo{
+  margin-left:10px;
+  border-left-style:dotted;
+  border-left-width:1px;
+  border-bottom-style:dotted;
+  border-bottom-width:1px;
+  padding-left:20px;
+  display:inline-block;
+  width:150px;
+  text-align:right;
+}
+#divmapa{
+  width:170px;
+}
+
+h1{
+ color:#338926;
+}
+.divdatosayuda{
+  padding:25px;
+}

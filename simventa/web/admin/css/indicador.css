@@ -1,0 +1,87 @@
+body{
+    font-family:Sans,Arial;
+    font-size:10pt;
+}
+#divtodo{
+    width:262px;
+    height:110px;
+    background-image:url('../fondoindicador.png');
+}
+#divtotal{
+  padding-top:5px;    
+  color:white;
+  width:130px;
+  height:50px;
+  
+  text-align:center;
+  display:inline-block;
+
+}
+#sptotal{ 
+  font-size:14pt; 
+  }
+
+#divmes{
+  
+  color:white;
+  width:130;
+  height:50px;  
+  
+  text-align:center;  
+   display:inline-block;  
+
+}
+
+#spmes{ 
+  font-size:26pt; 
+  }
+
+#divdia{
+  padding-top:5px;    
+  color:black;
+  width:100;
+  height:100px;  
+  text-align:center;  
+  float:right;
+  font-size:26pt;
+}
+#spdia{ 
+  font-size:36pt; 
+}
+#tablaflecha{
+    width:262px;
+    color:white;
+    margin:0px;
+    padding:0px;
+    border-collapse:collapse;
+    font-size:10pt;
+
+    }
+#trflecha{
+    height:24px;
+}
+#tablafecha tr td{
+    margin:0px;
+    padding:0px;
+    }
+#tdflecha{
+    width:18px;
+    background-image:url('../flechaizq.png') ;
+    background-color:#2049be;
+    margin:0px;
+    padding:0px;
+    
+}
+
+#tdizq{
+    background-color:#2049be;
+    width:200px;
+    padding-left:5px;
+    text-align:left;
+}
+#tdder{
+     background-color:#8632d8;
+     padding-right:3px;
+     text-align:right;
+}
+

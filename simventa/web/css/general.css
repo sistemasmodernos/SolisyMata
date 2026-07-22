@@ -1,0 +1,119 @@
+@media only screen and (-webkit-min-device-pixel-ratio : 1.5), only screen and (min-device-pixel-ratio : 1.5) { 
+@-viewport {
+    width: device-width;
+    zoom: .7;
+  }
+}
+body {
+    color: #333333;
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+    font-size:11px;
+    background-image: url(../img/bgk.gif);
+}
+
+
+table {
+    color: #333333;
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+    font-size:11px;
+}
+
+#divlogo{
+  background-color:#338926; 
+  padding:5px;
+}
+@media print{
+#divlogo{
+  display:none;
+  
+}
+#menu{
+    display:none;
+    }
+#divpie{
+    display:none;
+}
+#imptiq{
+    display:none;
+    }
+}
+
+#menu {
+
+    margin-bottom:10px;
+    padding-left:20px;
+    padding-top:5px;    
+    height:25px;
+    background-image:url('../img/fondona.jpg');
+
+}
+#menu ul{
+    list-style:none; /* Eliminamos los bullets */
+    margin:0px; /* Quitamos los margenes */
+    padding:0px; /* Quitamos el padding */
+}
+#menu ul li {
+    float:left; /* Hacemos que el menu se muestre horizontal */
+    padding-left:10px;
+    padding-right:10px;
+    border-right:1px solid #FFFFFF;
+}
+#menu ul li a{
+    text-decoration:none;
+    color:gray;
+    font-weight:bold;
+}
+#menu ul li a:hover{
+    color:#FFFFFF;
+}
+
+#cuerpo{
+ margin: 0 auto;
+ max-width:800px;
+ background-color:white;
+ padding:0px;
+ margin-top:15px;
+
+}
+/*
+@media only screen and (max-width: 1024px) {
+#cuerpo{
+ width:500px;
+}
+*/
+
+@media only screen and (-webkit-min-device-pixel-ratio : 1.5), only screen and (min-device-pixel-ratio : 1.5) { 
+#cuerpo{
+ width:340px;
+}
+#cbparada{
+    width:135px;
+    }
+}
+
+body {
+    width:550px;
+    color: #333333;
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+    font-size:10px;
+    background-image: url(../img/bgk.gif);
+}
+}
+#divmensaje{
+ float:right;
+ font-size:250%;
+ color:white;
+ margin:15px;
+ font-family:fantasy;
+}
+
+#divpie{
+ width:100%;
+ margin-top:20px;
+ border-top: solid 2px #338926;
+}
+.logotarjeta
+{
+	border: 20px 0 20px 0;
+	margin: 0 auto;
+}

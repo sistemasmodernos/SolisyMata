@@ -1,0 +1,220 @@
+<horarios>
+	<ruta id='2'>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>05:20</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>06:40</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>09:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>12:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>14:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>16:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>19:00</viaje>
+	</ruta>
+	<ruta id='37'>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>06:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>07:15</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>10:20</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>13:10</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>15:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>17:70</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>19:50</viaje>
+	</ruta>
+	<ruta id='3'>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>09:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>14:00</viaje>
+	</ruta>
+	<ruta id='38'>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>09:40</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>14:40</viaje>
+	</ruta>
+	<ruta id='5'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:45</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>15:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>18:15</viaje>
+	</ruta>
+	<ruta id='39'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>09:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:15</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:10</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>18:15</viaje>
+	</ruta>
+	<ruta id='7'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>04:20</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:15</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:45</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>10:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>18:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>20:15</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>22:00</viaje>
+	</ruta>
+	<ruta id='40'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>04:45</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>10:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>15:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:40</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>18:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>20:40</viaje>
+
+	</ruta>
+	<ruta id='9'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:45</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>10:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>15:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>19:10</viaje>
+	</ruta>
+	<ruta id='41'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>09:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>18:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>20:10</viaje>
+	</ruta>
+	<ruta id='11'>
+		<viaje tipo='1' dia='0'>08:00</viaje>
+		<viaje tipo='1' dia='0'>10:00</viaje>
+		<viaje tipo='1' dia='0'>12:00</viaje>
+		<viaje tipo='1' dia='0'>15:30</viaje>
+		<viaje tipo='1' dia='0'>17:00</viaje>
+		<viaje tipo='1' dia='0'>19:30</viaje>
+		<viaje tipo='1' dia='0'>22:00</viaje>
+	</ruta>
+	<ruta id='12'>
+		<viaje tipo='1' dia='0'>07:00</viaje>
+		<viaje tipo='1' dia='0'>09:00</viaje>
+		<viaje tipo='1' dia='0'>11:00</viaje>
+		<viaje tipo='1' dia='0'>13:00</viaje>
+		<viaje tipo='1' dia='0'>16:30</viaje>
+		<viaje tipo='1' dia='0'>18:00</viaje>
+		<viaje tipo='1' dia='0'>20:10</viaje>
+	</ruta>
+	<ruta id='13'>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>05:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>06:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>09:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>12:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>13:30</viaje>
+		<viaje tipo='1' dia='0'>16:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:05</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>19:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>22:00</viaje>
+	</ruta>
+	<ruta id='42'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>04:30</viaje>
+		<viaje tipo='1' dia='0'>05:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>08:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>10:15</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>12:30</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>14:15</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>16:00</viaje>
+		<viaje tipo='1' dia='0,1,2,3,4,5,6'>18:00</viaje>
+
+	</ruta>
+	<ruta id='15'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>19:00</viaje>
+	</ruta>
+	<ruta id='43'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:00</viaje>
+	</ruta>
+	<ruta id='17'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:30</viaje>
+	</ruta>
+	<ruta id='44'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>05:15</viaje>
+	</ruta>
+	<ruta id='19'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:30</viaje>
+	</ruta>
+	<ruta id='45'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>05:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:30</viaje>
+	</ruta>
+	<ruta id='21'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:00</viaje>
+	</ruta>
+	<ruta id='46'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:00</viaje>
+	</ruta>
+	<ruta id='23'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:00</viaje>
+	</ruta>
+	<ruta id='47'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:30</viaje>
+	</ruta>
+
+	<ruta id='25'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>09:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>15:00</viaje>
+		<viaje tipo='1' dia='0'>08:30</viaje>
+	</ruta>
+	<ruta id='48'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>08:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>10:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:00</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:00</viaje>
+		<viaje tipo='1' dia='0'>12:30</viaje>
+	</ruta>
+	<ruta id='27'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>11:00</viaje>
+	</ruta>
+	<ruta id='49'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>12:30</viaje>
+	</ruta>
+	<ruta id='29'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>06:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>13:30</viaje>
+	</ruta>
+	<ruta id='50'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>07:30</viaje>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>14:30</viaje>
+	</ruta>
+	<ruta id='31'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>16:00</viaje>
+	</ruta>
+	<ruta id='51'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:30</viaje>
+	</ruta>
+	<ruta id='32'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>17:30</viaje>
+		<viaje tipo='1' dia='0'>15:00</viaje>
+	</ruta>
+	<ruta id='52'>
+		<viaje tipo='1' dia='1,2,3,4,5,6'>04:45</viaje>
+		<viaje tipo='1' dia='0'>05:45</viaje>
+	</ruta>
+
+
+</horarios>

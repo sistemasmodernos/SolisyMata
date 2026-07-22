@@ -1,0 +1,255 @@
+
+.titulo{
+ padding:5px;
+ margin:0px;
+ border-style:solid;
+ border-width:1px;
+ border-color:#9FD47C;
+ font-size:120%;
+ text-align:center;
+ background-color:#9FD47C;
+ 
+}
+.contenido{
+ padding:5px;
+ border-style:solid;
+ border-width:1px;
+ border-color:#9FD47C;
+ border-top-style:none;
+}
+
+.tablapre td{
+  text-align: right;
+  padding:5px;
+ 
+  
+}
+.tablapre th{
+  font-weight: normal;
+  padding:5px;
+  font-style: italic;   
+}
+
+.botones{
+ padding:5px;
+ border-style:solid;
+ border-width:1px;
+ border-color:#9FD47C;
+ border-top-style:none;
+}
+
+#lbruta{
+ font-weight:bold; 
+}
+
+#tablaprecios{
+ padding-top:15px;
+
+ margin:auto;
+}
+#tablaprecios table {
+  border-collapse: collapse;
+}
+#txtcantidad{ width:35px;}
+#txtdepie{ width:35px;}
+
+.divdatost{
+ width:550px;
+  margin-left:10px;
+  margin-top:10px;
+ padding:5px;
+ min-height:200px;
+ display:inline-block;
+  
+}
+@media only screen and (max-width: 1024px) {
+.divdatost{
+ width:320px; 
+}    
+}
+
+
+
+
+.divdatost2{
+ width:750px;
+  margin-left:10px;
+  margin-top:10px;
+ padding:5px;
+ min-height:200px;
+ display:inline-block;
+ font-size:105%
+  
+}
+
+.divdatost2 ul li {
+    padding:5px;
+}
+
+#divpaso2 .contenido tr td { border-bottom: thin dotted gray;
+padding:5px;
+  height:40px;
+}
+
+
+.bienvenida{
+  text-align:center;
+}
+
+
+#spanruta{
+  font-weight:bold;
+}
+#spanparada{
+  font-weight:bold;
+}
+#spanhora{
+  font-weight:bold;
+}
+
+
+.divtarifas{
+  float:right;
+  margin:5px;
+  display:inline-block;
+}
+
+.divtarifas table {
+  border-style:solid;
+  border-color:#9fd47c;
+  border-width:1px;
+  border-collapse:collapse;
+ 
+}
+
+.divtarifas table tr th {
+ background-color:#9fd47c;
+ padding:5px;
+ margin:0px;
+
+}
+
+.divtarifas table tr td {
+ padding:3px;
+ margin:0px;
+
+}
+
+.divtarifas table thead tr  {
+ background-color:#9fd47c;
+}
+
+#tablatotales{
+ margin:10px;
+ font-size:150%;
+ font-weight:bold;
+ 
+}
+#tablatotales td {
+  padding:5px;
+}
+
+.monto{
+  text-align:right;
+}
+
+#tablacarrito{
+ margin-top:10px;
+ width:100%;
+}
+
+
+#div-mensaje-parada
+{
+margin-top:10px;
+border-style:solid;
+border-width:1px;
+border-color:#9fd47c;
+padding:5px;
+font-size:110%;
+color:red;
+width:200px;
+display:none;
+}
+
+#divdisponible{
+ display:inline-block;
+ font-size:120%;
+}
+
+#divdisponibledp{
+ display:inline-block;
+ font-size:120%;
+}
+
+
+.tooltip {
+	display:none;
+	position:absolute;
+	border:1px solid #333;
+	background-color:#161616;
+	border-radius:5px;
+	padding:10px;
+	color:#fff;
+	font-size:12px Arial;
+}
+.numerado{
+    font-weight:bold;
+}
+
+/* Default class for an overlay */
+.ow-overlay {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+
+  background: #424242;
+  opacity: 0.8;
+}
+
+/* Default class for both hidden overlay and modal window */
+.ow-closed {
+  display: none;
+}
+
+/* Default class for modal window */
+.modal {
+  position: fixed;
+  z-index: 20;
+  height: 200px;
+  left: 50%;
+  top: 100px;
+  width: 500px;
+ padding:10px;
+  background-color: #fff
+}
+
+#divmensaje{
+  font-size:150%;
+  color:white;
+  text-align:right;
+  font-weight:bolder;
+  margin-top:-10;
+}
+#mensajetiempo{
+    text-align:center;
+    font-size:200%;
+    paddding:20px;
+    
+    
+}
+
+.mensajeamarillo
+{
+	font-size:125%;
+	background-color:#FF0;
+	color:#F00;
+}
+
+
+input [type=radio]{
+ margin:10px;
+}
