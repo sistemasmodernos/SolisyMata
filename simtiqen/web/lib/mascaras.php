@@ -4,18 +4,26 @@
   include_once('lib/nucleo.php');
 //  include_once('lib/parametro.php');
 
-  function ImprimeTiqueteF($pimpresora,$pfactura){
-    $tiq = new Tiquete();
-    $idtiq = $tiq->idxFactura($pimpresora,$pfactura);
-    if($idtiq!=null)
+  function ImprimeTiqueteF($pimpresora,$pfactura,$tiptiq){
+    if(!isset($tiptiq))
+      $tipptiq="T";
+
+    if($tiptiq=="T"){
+    	$tiq = new Tiquete();
+    	$idtiq = $tiq->idxFactura($pimpresora,$pfactura);
+      if($idtiq!=null)
        return ImprimeTiquete($idtiq);
-    $enco = new Encomienda();
-    $idtiq = $enco->idxFactura($pimpresora,$pfactura);
-    if($idtiq!=null)
-       return ImprimeEncomienda($idtiq);
-    else
-      return "Factura ".$pfactura." no existe en esta impresora";
-    
+      else
+       return "Factura ".$pfactura." no existe en esta impresora";
+    }
+    else{
+      $enco = new Encomienda();
+      $idtiq = $enco->idxFactura($pimpresora,$pfactura);
+      if($idtiq!=null)
+         return ImprimeEncomienda($idtiq);
+      else
+        return "Factura ".$pfactura." no existe en esta impresora";
+    }
   }
 
     function ImprimeTiquete($idtiquete){
@@ -189,59 +197,65 @@ function ImprimeEncomienda($idencomienda){
       $cad.="\r\n";
       $cad.="    --------------------------------\r\n";
       $cad.="    Guia No: ***" .$letran.$en->factura.$letraf."*** \r\n";
-      if($en->tipocedula=="00"){
-           $cad.=" Tiquete Electronica v4.3 : \r\n";
+      if($en->tipocedfa=="00"){
+           $cad.="    Tiquete Electronico v4.4 : \r\n";
         }
         else{
-           $cad.=" Factura Electronica v4.3 : \r\n";
-       }
-      $cad.="  " .$en->facturafe."\r\n";
-      $cad.="  Clave: \r\n ";
-      $cad.=" ".substr($en->clavefe,0,25)."\r\n";
-      $cad.=" ".substr($en->clavefe,25,25)."\r\n";
+           $cad.="    Factura Electronica v4.4 : \r\n";
+        }
+      $cad.="    " .$en->facturafe."\r\n";
+      $cad.="    Clave: \r\n ";
+      $cad.="    ".substr($en->clavefe,0,25)."\r\n";
+      $cad.="    ".substr($en->clavefe,25,25)."\r\n";
       if($en->formapago->idFormaPago==3){
-        $cad.="  Tipo de Venta: Contado \r\n";
-        $cad.="  Medio de Pago: Efectivo\r\n";
+        $cad.="    Tipo de Venta: Contado \r\n";
+        $cad.="    Medio de Pago: Efectivo\r\n";
       }
       else
       {
         if($en->formapago->idFormaPago==2){
-          $cad.="  Tipo de Venta: Credito\r\n";
-          $cad.="  Medio de Pago: Efectivo\r\n";
+          $cad.="    Tipo de Venta: Credito\r\n";
+          $cad.="    Medio de Pago: Efectivo\r\n";
         }
         else
         {
-          $cad.="  Tipo de Venta: Contado\r\n";
-          $cad.="  Medio de Pago: Efectivo\r\n";
+          $cad.="    Tipo de Venta: Contado\r\n";
+          $cad.="    Medio de Pago: Efectivo\r\n";
         }
       }
-      if($en->retirada==1)
-          $cad.="  Estado: Retirada\r\n";
+       if($en->retirada==1)
+          $cad.="    Estado: Retirada\r\n";
       else
-          $cad.="  Estado: Pendiente de retiro\r\n";
-  
-      if($en->tipocedula=="00"){
-          $cad.="  Cedula: No especificada \r\n";
+          $cad.="    Estado: Pendiente de retiro\r\n";
+
+
+        if($en->tipocedula=="00"){
+          //$cad.="    Cedula: No especificada \r\n";
         }
         else{
-          $cad.="  Cedula: ".$en->cedremi."\r\n";
-          $cad.="  Correo: ".$en->emailremi."\r\n";
+            $cad.="    Cedula: ".$en->cedulafa."\r\n";
+            $cad.="    Nombre: ".$en->nombrefa."\r\n";
+            $cad.="    Correo: ".$en->correofa."\r\n";
         }
 
 
-      $cad.="  ------------------------------------\r\n";
+      $cad.="    ------------------------------------\r\n";
+     
 
-      //$cad.="    ------------------------------------\r\n";
+//$cad.="    ------------------------------------\r\n";
       $en->parada->Cargar();
-      $cad.= $letran. wordwrap("    Retira: " .$en->destinatario, 28, "\r\n  ") .$letraf. "\r\n";
+      $cad.= $letran. wordwrap("    Retira: ".$en->ceddesti." ".$en->destinatario, 28, "\r\n  ") .$letraf. "\r\n";
+      if($en->retirada==1)
+         $cad.= $letran. wordwrap("     Retirada por : " .$en->autocedula." ".$en->autonombre, 30, "\r\n    ") .$letraf. "\r\n";
       //$cad.="    Destinatario :\r\n";
-      //$cad.="    ".$en->ceddesti."\r\n";
-      //$cad.="    ".$en->destinatario."\r\n\r\n\r\n";
+      //if (trim((string)$en->ceddesti) !== '')
+      //  $cad .= "    " . $en->ceddesti . "\r\n";
+      //$cad.="    ".$en->destinatario."\r\n\r\n";
       $cad.="    Destino: ".$en->parada->nombre."\r\n";
       $cad.="    Bultos: ".number_format($en->cantbul,0)."\r\n";
       $cad.="    Precio: ".number_format($en->monto-$en->iva,2)."\r\n";
-      $cad.="    IVA   : ".number_format($en->iva,2)."\r\n";
-      $cad.="    Total : ".number_format($en->monto,2)."\r\n";
+      $cad.="    IVA: ".number_format($en->iva,2)."\r\n";
+      $cad.="    Total: ".number_format($en->monto,2)."\r\n";
       $cad.="    Monto en Colones (CRC)"."\r\n";
       if($en->declarado == 0){
           $cad.="    No Declaró Valor\r\n";
@@ -284,15 +298,15 @@ function ImprimeEncomienda($idencomienda){
       //$cad.="    Peso         :".$en->peso."\r\n";
       //$cad.="    FIRMA :  _________________________\r\n\r\n\r\n";
       $cad.="    -------------------------------\r\n";
-      $cad.="    Factura Amparada Res: 11-97 DGTD\r\n";
-      $cad.= "\r\n";
-      $cad.="   Además tiene un límite 30 d� \r\n";
-      $cad.="   naturales para retirar su encomienda\r\n";
-      $cad.="   o se declara en abandono\r\n";
-      $cad.="   No aplica para encomiendas\r\n con valor declarado ni dineros\r\n";
-      $cad.="   Perecederos solamente 3 días\r\n para retirar o se desecha\r\n";
-      $cad.="   Fecha Impre.: ".date("d-m-Y H:i:s")."\r\n";  
+      $cad.="  Factura Amparada Res: DGT-R-48-2016\r\n";
+      $cad.="  Además tiene un límite 30 día\n";
+      $cad.="  naturales para retirar su encomienda\r\n";
+      $cad.="  o se declara en abandono\r\n";
+      $cad.="  No aplica para encomiendas\r\n con valor declarado ni dineros\r\n";
+      $cad.="  Perecederos solamente 3 días\r\n para retirar o se desecha\r\n";
+      $cad.="  Fecha Impre.: ".date("d-m-Y H:i:s")."\r\n";  
 
+      $cad.= "\r\n";
       $cad.= "\r\n\r\n".chr(27).chr(105).chr(27).'i';
       // $cad.= "\r\n\r\n";
       //echo $cad;
@@ -642,7 +656,6 @@ function ImprimeEncomiendaNC($idencomienda){
         
         
     }
-
 
 
 ?>
